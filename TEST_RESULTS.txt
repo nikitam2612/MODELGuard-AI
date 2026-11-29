@@ -1,0 +1,17 @@
+MODELGuard AI - updated test results
+
+Command: python -m pytest -q
+Result: 10 passed
+
+Additional smoke check:
+- app.py compiled successfully.
+- Bundled sample dataset: 1,200 rows.
+- Split: 720 train / 240 validation / 240 final test.
+- Selected challenger: Random Forest (selected by validation ROC-AUC).
+- Validation-selected operating threshold: 0.30 (F1-based).
+- Final test ROC-AUC: 0.8997.
+- Final test PR-AUC: 0.7979.
+- Final test Brier score: 0.0929.
+- PSI status without separate monitoring upload: not_provided (no misleading random-split PSI).
+
+These results are from the bundled synthetic demonstration dataset, not real customer or production data.

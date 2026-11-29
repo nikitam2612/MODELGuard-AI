@@ -1,0 +1,1 @@
+The bundled sample_credit_data.csv is synthetic demonstration data generated for this project. It is not real customer data and must not be represented as a real credit portfolio. The target column is `default` (1 = simulated default, 0 = simulated non-default).
