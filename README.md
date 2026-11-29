@@ -93,7 +93,7 @@ MODELGuard AI demonstrates a structured validation workflow designed to make the
 
 ```bash
 git clone https://github.com/nikitam2612/MODELGuard-AI.git
-cd MODELGuard-AI-upgraded
+cd MODELGuard-AI
 ```
 
 ### 2. Create a virtual environment
@@ -270,9 +270,23 @@ MODELGuard-AI-upgraded/
 - Support for externally supplied model artifacts and prediction files.
 - Expanded monitoring and governance workflows.
 
+
 ## Screenshots
 
-Screenshots of the running application will be added after capturing and verifying the dashboard.
+### 1. Validation overview
+![Validation overview](screenshots/01-validation-overview.png)
+
+### 2. Discrimination and classification diagnostics
+![Discrimination diagnostics](screenshots/02-discrimination-diagnostics.png)
+
+### 3. Threshold sensitivity
+![Threshold sensitivity](screenshots/03-threshold-sensitivity.png)
+
+### 4. Probability calibration
+![Probability calibration](screenshots/04-probability-calibration.png)
+
+### 5. Stability, feature importance and validation findings
+![Model validation findings](screenshots/05-psi-feature-importance-findings-limitations.png)
 
 ## Responsible use
 
